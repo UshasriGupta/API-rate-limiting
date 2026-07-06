@@ -1,17 +1,25 @@
-## API Rate Limiting
+# API Rate Limiting
 
-### Package Used
+## Objective
+Implement API rate limiting to prevent abuse and improve API security.
+
+## Technologies Used
+- Node.js
+- Express.js
 - express-rate-limit
 
-### Configuration
-- Time Window: 1 minute
-- Maximum Requests: 5
+## Features
+- Limits each client to 5 requests per minute.
+- Returns an error when the limit is exceeded.
+- Protects API endpoints from excessive requests.
 
-### Features
-- Prevents API abuse
-- Protects server resources
-- Returns an error when the limit is exceeded
+## How to Run
+1. Install dependencies:
+   npm install
 
-### Testing
+2. Start the server:
+   npm start
+
+## Testing
 - First 5 requests: Successful
 - 6th request: "Too many requests. Try again after one minute."
